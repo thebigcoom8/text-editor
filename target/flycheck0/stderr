@@ -1,0 +1,11 @@
+    Checking text-editor v0.1.0 (/workspaces/text-editor)
+warning: unused dependency `my-utilities`
+ --> Cargo.toml:7:1
+  |
+7 | my-utilities = { git = "https://github.com/thebigcoom8/my-utilities" }
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `my-utilities`
+warning: `text-editor` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.35s
