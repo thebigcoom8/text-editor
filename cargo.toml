@@ -1,0 +1,2 @@
+[dependencies]
+my-utilities = { git = "https://github.com/thebigcoom8/my-utilities" }
