@@ -1,2 +1,9 @@
+[package]
+name = "text-editor"
+version = "0.1.0"
+edition = "2021"
+
 [dependencies]
 my-utilities = { git = "https://github.com/thebigcoom8/my-utilities" }
+ratatui = "0.29"
+crossterm = "0.28"
